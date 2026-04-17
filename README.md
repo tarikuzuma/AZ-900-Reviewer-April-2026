@@ -26,3 +26,8 @@ npm run dev
 ```bash
 npm run build
 ```
+
+----
+Vibe Coded by:
+@allain-tabudlo
+@tarikuzuma
