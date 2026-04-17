@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Extract multiple-choice questions from a PL-900 reviewer PDF into JSON.
+"""Extract multiple-choice questions from a AZ-900 reviewer PDF into JSON.
 
 This tries to parse blocks with:
 - options like `A. ...`, `B. ...` ... up to `E. ...`
 - an `Answer: X` line where X is one or more letters (e.g., `Answer: C` or `Answer: AD`)
 
 Usage:
-  python scripts/extract_from_pdf.py --pdf ./pl-900.pdf --out ./src/data/questions.json
+  python scripts/extract_from_pdf.py --pdf ./az-900.pdf --out ./src/data/questions.json
 """
 
 import argparse, json, re
